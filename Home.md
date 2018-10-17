@@ -1,1 +1,1 @@
-![DDD-Organization](https://gpjddw.bn.files.1drv.com/y4pv0Tg4mWG0DjBFooJcyZtPD3OTG5lwF96zXsalUXMIrXx5r1dX3Dydgch1vV_DVQAzJ0X55R6dOJwDie7GcRc50ZmeJT3c8gSILlQ2zMTQvmuL2esPA1eKRHznHOMCEFsMTcjVu-Ihgj4CpOrjR33dk0A1YsUtj15LwCPoxFPxtpEp4WF1wWnwEopJ6sMzD9D/DDD-ControlSchool.png)
+![N-Layer](https://goo.gl/TQtzvR)
